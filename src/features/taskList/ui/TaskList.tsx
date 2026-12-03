@@ -34,7 +34,7 @@ export const TaskList: React.FC = () => {
                 f => <FilterButton
                     key={f}
                     name={f}
-                    onClick={useCallback((e) => setFilter(f as Filter), [setFilter])}
+                    onClick={useCallback((_) => setFilter(f as Filter), [setFilter])}
                 />
             )}
         </div>
@@ -42,7 +42,7 @@ export const TaskList: React.FC = () => {
             {filteredTasks.map(task => <div key={task.id} className={cls['task-card']}>
                 <TaskCard id={task.id} title={task.title} completed={task.completed}/>
                 <button
-                    onClick={(e) => removeTask(task.id)}
+                    onClick={(_) => removeTask(task.id)}
                 >
                     Remove
                 </button>

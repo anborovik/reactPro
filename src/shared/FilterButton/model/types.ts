@@ -1,3 +1,5 @@
+import React from "react"
+
 export interface IFilterBtnProps {
     name: string
     disabled?: boolean
