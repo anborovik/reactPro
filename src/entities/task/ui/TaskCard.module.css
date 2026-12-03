@@ -1,0 +1,13 @@
+.task {
+    border: 2px solid red;
+    padding: 16px;
+    width: 500px;
+    border-radius: 4px;
+    background-color: lightcoral;
+    color: black;
+}
+
+.completed {
+    border: 2px solid green;
+    background-color: lightgreen;
+}
