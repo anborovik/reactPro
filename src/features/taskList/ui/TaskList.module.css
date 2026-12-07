@@ -1,27 +1,27 @@
 .task-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  .filter {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding-bottom: 24px;
+  }
+
+  .tasks {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    gap: 16px;
 
-    .filter {
-        display: flex;
-        flex-direction: row;
-        gap: 16px;
-        padding-bottom: 24px;
+    .task-card {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
     }
-
-    .tasks {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-
-        .task-card {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-        }
-    }
+  }
 }

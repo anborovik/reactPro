@@ -1,12 +1,12 @@
-import { TaskPage } from 'pages/tasks'
-import './App.css'
+import { TaskPage } from 'pages/tasks';
+import './App.css';
 
 function App() {
   return (
     <div>
-      <TaskPage/>
+      <TaskPage />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
