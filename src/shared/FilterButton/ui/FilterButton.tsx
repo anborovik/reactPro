@@ -1,14 +1,19 @@
-import React from 'react';
+import React, { useCallback, memo } from 'react';
 import type { IFilterBtnProps } from '../model/types';
 import cls from './FilterButton.module.css';
 import cx from 'classnames';
 
-export const FilterButton: React.FC<IFilterBtnProps> = ({
+export const FilterButton: React.FC<IFilterBtnProps> = memo(({
   name,
   disabled = false,
   selected,
-  onClick,
-}) => {
+  setFilter
+}: IFilterBtnProps) => {
+  const onClick = useCallback(
+    (_: React.MouseEvent<HTMLButtonElement, MouseEvent>) => setFilter(name),
+    [name, setFilter]
+  )
+
   return (
     <button
       disabled={disabled}
@@ -18,4 +23,4 @@ export const FilterButton: React.FC<IFilterBtnProps> = ({
       {name}
     </button>
   );
-};
+});

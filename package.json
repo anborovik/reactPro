@@ -18,7 +18,9 @@
     "printWidth": 100
   },
   "dependencies": {
+    "@react-md/material-icons": "^7.0.8",
     "classnames": "^2.5.1",
+    "material-icons": "^1.13.14",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
