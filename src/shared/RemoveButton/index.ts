@@ -1,1 +1,1 @@
-export { RemoveButton } from './ui/RemoveButton'
+export { RemoveButton } from './ui/RemoveButton';

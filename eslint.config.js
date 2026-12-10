@@ -10,6 +10,9 @@ import nodeResolver from 'eslint-import-resolver-node';
 import globals from 'globals';
 
 export default [
+  {
+    ignores: ['eslint.config.js', 'dist/', 'build/'],
+  },
   js.configs.recommended,
   prettier,
 
@@ -56,7 +59,10 @@ export default [
       ...react.configs.recommended.rules,
       ...reactHooks.configs.recommended.rules,
       ...jsxA11y.configs.recommended.rules,
-      ...importPlugin.configs.recommended.rules
+      ...importPlugin.configs.recommended.rules,
+      'react/display-name': 'off',
+      'no-unused-vars': 'off',
+      'react/react-in-jsx-scope': 'off',
     },
   },
 ];

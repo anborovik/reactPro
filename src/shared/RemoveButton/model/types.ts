@@ -1,4 +1,4 @@
 export interface IRemoveBtnProps {
-    id: string
-    handleRemove: (id: string) => void
+  id: string;
+  handleRemove: (id: string) => void;
 }

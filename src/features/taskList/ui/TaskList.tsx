@@ -1,7 +1,7 @@
 import React from 'react';
 import { TASKS_LIST, FILTERS } from '../model/data';
 import cls from './TaskList.module.css';
-import { useTasks} from '../model/useTasks';
+import { useTasks } from '../model/useTasks';
 import { TaskCard } from 'entities/task';
 import { FilterButton } from 'shared/FilterButton';
 import { RemoveButton } from 'shared/RemoveButton';
@@ -15,7 +15,7 @@ export const TaskList: React.FC = () => {
         {FILTERS.map((f) => (
           <FilterButton
             key={f}
-            name={f}
+            filter={f}
             selected={f === filter}
             setFilter={setFilter as (filter: string) => void}
           />
@@ -25,7 +25,7 @@ export const TaskList: React.FC = () => {
         {tasks.map((task) => (
           <div key={task.id} className={cls['task-card']}>
             <TaskCard id={task.id} title={task.title} completed={task.completed} />
-            <RemoveButton id={task.id} handleRemove={removeTask}/>
+            <RemoveButton id={task.id} handleRemove={removeTask} />
           </div>
         ))}
       </div>

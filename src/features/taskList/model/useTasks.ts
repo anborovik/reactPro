@@ -4,7 +4,7 @@ import { useCallback, useState, useMemo } from 'react';
 export type Filter = 'all' | 'completed' | 'incompleted';
 
 interface IUseTasks {
-  setFilter: (f: Filter) => void;
+  setFilter: (filter: Filter) => void;
   removeTask: (id: string) => void;
   tasks: Task[];
   filter: Filter;
@@ -15,14 +15,15 @@ export const useTasks = (initial: Task[]): IUseTasks => {
   const [tasksData, setTasksData] = useState(initial);
 
   const filteredTasks = useMemo(
-    () => tasksData.filter((task) => {
-      if (filter === 'completed') return task.completed;
-      else if (filter === 'incompleted') return !task.completed;
-      else return true;
-    }),
-    [tasksData.length, filter]
-  )
- 
+    () =>
+      tasksData.filter((task) => {
+        if (filter === 'completed') return task.completed;
+        else if (filter === 'incompleted') return !task.completed;
+        else return true;
+      }),
+    [tasksData.length, filter],
+  );
+
   const removeTask = useCallback(
     (id: string): void => {
       setTasksData(tasksData.filter((task) => id !== task.id));
