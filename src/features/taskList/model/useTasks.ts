@@ -1,10 +1,10 @@
 import type { Task } from 'entities/task';
-import { useCallback, useState } from 'react';
+import { useCallback, useState, useMemo } from 'react';
 
 export type Filter = 'all' | 'completed' | 'incompleted';
 
 interface IUseTasks {
-  setFilter: (f: Filter) => void;
+  setFilter: (filter: Filter) => void;
   removeTask: (id: string) => void;
   tasks: Task[];
   filter: Filter;
@@ -12,17 +12,27 @@ interface IUseTasks {
 
 export const useTasks = (initial: Task[]): IUseTasks => {
   const [filter, setFilter] = useState('all' as Filter);
-  const [tasks, setTasks] = useState(initial);
+  const [tasksData, setTasksData] = useState(initial);
+
+  const filteredTasks = useMemo(
+    () =>
+      tasksData.filter((task) => {
+        if (filter === 'completed') return task.completed;
+        else if (filter === 'incompleted') return !task.completed;
+        else return true;
+      }),
+    [tasksData.length, filter],
+  );
 
   const removeTask = useCallback(
     (id: string): void => {
-      setTasks(tasks.filter((task) => id !== task.id));
+      setTasksData(tasksData.filter((task) => id !== task.id));
     },
-    [tasks.length],
+    [tasksData.length],
   );
 
   return {
-    tasks,
+    tasks: filteredTasks,
     filter,
     removeTask,
     setFilter,
