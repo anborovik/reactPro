@@ -21,14 +21,14 @@ export const useTasks = (initial: Task[]): IUseTasks => {
         else if (filter === 'incompleted') return !task.completed;
         else return true;
       }),
-    [tasksData.length, filter],
+    [tasksData, filter],
   );
 
   const removeTask = useCallback(
     (id: string): void => {
       setTasksData(tasksData.filter((task) => id !== task.id));
     },
-    [tasksData.length],
+    [tasksData, setTasksData],
   );
 
   return {
