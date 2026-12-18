@@ -19,10 +19,12 @@
   },
   "dependencies": {
     "@react-md/material-icons": "^7.0.8",
+    "@reduxjs/toolkit": "^2.16.0",
     "classnames": "^2.5.1",
     "material-icons": "^1.13.14",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
