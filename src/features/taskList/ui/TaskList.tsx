@@ -1,5 +1,5 @@
 import React from 'react';
-import { TASKS_LIST, FILTERS } from '../model/data';
+import { FILTERS } from '../model/data';
 import cls from './TaskList.module.css';
 import { useTasks } from '../model/useTasks';
 import { TaskCard } from 'entities/task';
@@ -7,7 +7,7 @@ import { FilterButton } from 'shared/FilterButton';
 import { RemoveButton } from 'shared/RemoveButton';
 
 export const TaskList: React.FC = () => {
-  const { tasks, filter, removeTask, setFilter } = useTasks(TASKS_LIST);
+  const { tasks, filter, removeTask, setFilter } = useTasks();
 
   return (
     <div className={cls['task-list']}>

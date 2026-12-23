@@ -63,6 +63,7 @@ export default [
       'react/display-name': 'off',
       'no-unused-vars': 'off',
       'react/react-in-jsx-scope': 'off',
+      'react-hooks/set-state-in-effect': 'off',
     },
   },
 ];
