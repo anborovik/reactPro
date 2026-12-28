@@ -1,12 +1,15 @@
-import { TaskPage } from 'pages/tasks';
 import './App.css';
 import { Provider } from 'react-redux';
 import { store } from './store';
+import { RouterProvider } from 'react-router-dom';
+import { router } from './router';
+import { ToastContainer } from 'react-toastify';
 
 function App() {
   return (
     <Provider store={store}>
-      <TaskPage />
+      <ToastContainer />
+      <RouterProvider router={router} />
     </Provider>
   );
 }
