@@ -1,0 +1,16 @@
+.fields-array {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+
+  .link-field {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 16px;
+  }
+
+  .add-btn {
+    width: max-content;
+  }
+}

@@ -18,13 +18,19 @@
     "printWidth": 100
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.37",
     "@react-md/material-icons": "^7.0.8",
     "@reduxjs/toolkit": "^2.16.0",
+    "antd": "^6.7.4",
     "classnames": "^2.5.1",
     "material-icons": "^1.13.14",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-redux": "^9.3.1"
+    "react-hook-form": "^7.94.0",
+    "react-redux": "^9.3.1",
+    "react-router-dom": "^7.18.8",
+    "react-toastify": "^11.2.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
