@@ -1,6 +1,7 @@
 import { Segmented } from 'antd';
 import React, { useCallback } from 'react';
 import { useLocation, Outlet, useNavigate } from 'react-router-dom';
+import { URLS } from '../model/data';
 
 export const RootPage: React.FC = () => {
   const location = useLocation();
@@ -11,7 +12,7 @@ export const RootPage: React.FC = () => {
   return (
     <div>
       <Segmented
-        options={['tasks', 'login']}
+        options={URLS}
         value={location.pathname}
         onChange={handleChangePage}
       />
