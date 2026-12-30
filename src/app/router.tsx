@@ -1,4 +1,5 @@
 import { LoginPage } from 'pages/login';
+import { RefsPage } from 'pages/refs';
 import { RootPage } from 'pages/root';
 import { TaskPage } from 'pages/tasks';
 import { WelcomePage } from 'pages/welcome';
@@ -13,6 +14,9 @@ export const router = createHashRouter(
       </Route>
       <Route path="login">
         <Route index element={<LoginPage />} />
+      </Route>
+      <Route path="refs">
+        <Route index element={<RefsPage />} />
       </Route>
     </Route>,
   ),
